@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:34:11Z",
+  "generated_at": "2026-12-13T04:25:44Z",
   "tool": "FreeNodeHub/1.0",
   "sources": [
     {
@@ -9,86 +9,87 @@
       "license": "MIT",
       "ok": true,
       "http_status": 200,
-      "bytes": 595976,
-      "raw_nodes": 1741,
+      "bytes": 561110,
+      "raw_nodes": 1665,
       "kept_nodes": 420,
       "error": null,
       "from_cache": false,
       "rejected": {
-        "bad_sni": 94,
-        "tls_ip_without_sni": 55,
-        "grpc_without_service_name": 21,
-        "http_without_opts": 1
+        "bad_sni": 106,
+        "tls_ip_without_sni": 39,
+        "grpc_without_service_name": 20,
+        "bad_uuid": 2
       }
     }
   ],
   "counts": {
-    "raw": 1741,
+    "raw": 1665,
     "sanitized": 420,
     "duplicates_removed": 0,
     "after_cap": 420,
-    "probed_alive": 283,
-    "published": 283
+    "probed_alive": 290,
+    "published": 290
   },
   "rejected_reasons": {
-    "http_without_opts": 1,
-    "tls_ip_without_sni": 55,
-    "bad_sni": 94,
-    "grpc_without_service_name": 21
+    "bad_sni": 106,
+    "tls_ip_without_sni": 39,
+    "grpc_without_service_name": 20,
+    "bad_uuid": 2
   },
   "by_region": {
-    "SG": 28,
-    "US": 126,
-    "JP": 35,
-    "GB": 17,
-    "KR": 3,
-    "IL": 4,
-    "CA": 4,
-    "HK": 4,
-    "FR": 9,
+    "JP": 39,
+    "FR": 14,
+    "SG": 30,
+    "AU": 9,
+    "KR": 4,
+    "VN": 1,
+    "HK": 3,
+    "US": 112,
+    "CA": 3,
+    "GB": 15,
+    "NL": 9,
+    "MY": 1,
+    "SE": 3,
+    "IL": 5,
     "UA": 1,
-    "NL": 7,
+    "CH": 3,
     "IN": 3,
-    "IT": 5,
-    "CH": 5,
-    "DE": 10,
-    "VN": 2,
-    "ES": 2,
-    "UNKNOWN": 1,
-    "EE": 2,
-    "SE": 6,
-    "IE": 1,
-    "BG": 1,
-    "SC": 3,
-    "PL": 1,
+    "DE": 17,
     "AT": 1,
-    "RU": 2
+    "IE": 4,
+    "CZ": 1,
+    "ES": 1,
+    "KZ": 2,
+    "IT": 4,
+    "PL": 1,
+    "AE": 1,
+    "FI": 3
   },
   "by_protocol": {
-    "vless": 92,
-    "ss": 118,
-    "vmess": 64,
-    "hysteria2": 6,
-    "trojan": 3
+    "hysteria2": 5,
+    "trojan": 17,
+    "vless": 90,
+    "ss": 116,
+    "vmess": 62
   },
   "probe": {
     "enabled": true,
     "tested": 420,
-    "alive": 283,
+    "alive": 290,
     "loaded_ratio": 1.0,
-    "median_delay_ms": 118,
-    "min_delay_ms": 18,
-    "max_delay_ms": 1003
+    "median_delay_ms": 124,
+    "min_delay_ms": 12,
+    "max_delay_ms": 523
   },
   "gate": {
-    "previous_total": 290,
-    "threshold": 145,
+    "previous_total": 283,
+    "threshold": 141,
     "decision": "publish",
-    "reason": "节点数 283 ≥ 门槛 145"
+    "reason": "节点数 290 ≥ 门槛 141"
   },
   "validation": {
     "ok": true,
-    "message": "time=\"2026-12-12T09:34:12.786720520Z\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-12-12T09:34:12.804093795Z\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-12-12T09:34:12.804109243Z\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-12-12T09:34:12.804191618Z\" level=info msg=\"Initial configuration complete, total time: 17ms\"\nconfiguration file /tmp/fnh-val-8m8l4waa/validate.yaml test is successful"
+    "message": "time=\"2026-12-13T04:25:46.360991084Z\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-12-13T04:25:46.380996642Z\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-12-13T04:25:46.381046413Z\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-12-13T04:25:46.381197682Z\" level=info msg=\"Initial configuration complete, total time: 20ms\"\nconfiguration file /tmp/fnh-val-javgq_4q/validate.yaml test is successful"
   },
   "sources_excluded_by_license": [
     {
