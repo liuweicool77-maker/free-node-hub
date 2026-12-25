@@ -3,21 +3,9 @@
 # 仅包含顶层 proxies 字段；不含规则/DNS/TUN/脚本等任何可改变客户端行为的配置。
 # 上游来源见 dist/stats.json 与仓库 README。
 proxies:
-- name: FREE-JP-au-1465e1
+- name: FREE-JP-au-694e8a
   type: ss
-  server: 82.47.148.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-JP-au-79d687
-  type: ss
-  server: 82.47.148.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-TW-au-948752
-  type: ss
-  server: 136.176.200.9
+  server: 82.47.148.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -27,33 +15,9 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-SG-au-004ecb
+- name: FREE-KR-au-926b2b
   type: ss
-  server: 149.88.106.83
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-KR-au-1e6490
-  type: ss
-  server: 158.247.233.85
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-20f321
-  type: ss
-  server: 45.43.206.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-KR-au-e8f231
-  type: ss
-  server: 141.164.54.56
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-322014
-  type: ss
-  server: 185.242.5.114
+  server: 141.164.37.134
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -63,1874 +27,21 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a8ad8c
+- name: FREE-KH-au-fff739
   type: ss
-  server: 45.89.173.234
+  server: 164.37.216.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-689e89
+- name: FREE-US-au-9c2c88
   type: ss
-  server: 82.102.31.194
+  server: 176.126.192.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a09ae1
+- name: FREE-US-au-97a8e8
   type: ss
-  server: 82.102.31.122
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-dd00e9
-  type: ss
-  server: 173.232.201.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-89cd04
-  type: ss
-  server: 45.43.206.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-d6f51f
-  type: ss
-  server: 173.232.201.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-KR-au-e4bafc
-  type: ss
-  server: 141.164.34.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-PH-au-a2d273
-  type: ss
-  server: 217.119.143.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-83b744
-  type: ss
-  server: 167.88.61.44
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-3f79e2
-  type: ss
-  server: 38.68.134.131
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-c6d615
-  type: ss
-  server: 45.89.173.210
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-VN-au-c8299c
-  type: ss
-  server: 171.244.3.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-03e490
-  type: ss
-  server: 95.173.217.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-SG-au-aefed7
-  type: ss
-  server: 149.88.107.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a3d540
-  type: ss
-  server: 167.88.61.232
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-104f87
-  type: ss
-  server: 92.113.194.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-76e6ec
-  type: ss
-  server: 173.232.182.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-cb3d17
-  type: ss
-  server: 167.88.61.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-186259
-  type: ss
-  server: 38.114.121.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-0aab7b
-  type: ss
-  server: 162.251.60.25
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-44896d
-  type: ss
-  server: 188.208.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-5201ab
-  type: ss
-  server: 45.43.206.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-AU-au-914b84
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-680d8b
-  type: ss
-  server: 38.91.106.13
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-2e6c77
-  type: ss
-  server: 139.64.165.125
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-JP-au-b65326
-  type: ss
-  server: 163.8.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-de5009
-  type: ss
-  server: 216.106.182.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-994851
-  type: ss
-  server: 38.68.134.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-d2caef
-  type: ss
-  server: 67.220.95.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-d0afd8
-  type: ss
-  server: 68.67.199.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-7d4c28
-  type: ss
-  server: 38.91.107.6
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-27347c
-  type: ss
-  server: 82.102.30.34
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-UA-au-f0dcc9
-  type: ss
-  server: 178.93.231.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-JP-au-33d113
-  type: trojan
-  server: logical-kodiak.otter826.click
-  port: 443
-  password: UX82473651
-  sni: logical-kodiak.otter826.click
-- name: FREE-JP-au-a37f72
-  type: trojan
-  server: logical-kodiak.otter826.click
-  port: 443
-  password: UX82473651
-- name: FREE-JP-au-8a8a3f
-  type: trojan
-  server: 94.177.131.173
-  port: 443
-  password: UX82473651
-  sni: logical-kodiak.otter826.click
-- name: FREE-JP-au-5e634f
-  type: vless
-  server: 82.47.148.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-JP-au-7c589f
-  type: vless
-  server: 82.47.148.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-JP-au-2f88bf
-  type: vless
-  server: 103.137.215.121
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  client-fingerprint: chrome
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-JP-au-bf6965
-  type: vless
-  server: 82.47.148.34
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-JP-au-bd3419
-  type: vless
-  server: 38.207.136.179
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  client-fingerprint: random
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-KR-au-f8974e
-  type: vless
-  server: 64.176.226.66
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-JP-au-387908
-  type: vless
-  server: 82.47.148.25
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-HK-au-5a22c2
-  type: vless
-  server: 151.247.44.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-HK-au-0ed843
-  type: vless
-  server: 151.247.44.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-KR-au-4562e3
-  type: vless
-  server: 141.164.54.56
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-539211
-  type: vless
-  server: 66.90.116.135
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-  client-fingerprint: firefox
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-IN-au-132b69
-  type: vless
-  server: 155.117.141.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-5d5fee
-  type: vless
-  server: 178.83.114.61
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-IN-au-7ffb0f
-  type: vless
-  server: 155.117.141.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-d6b33b
-  type: vless
-  server: 178.83.114.106
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-LK-au-a040bf
-  type: vless
-  server: 95.134.118.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-NP-au-96cce6
-  type: vless
-  server: 147.136.86.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-KH-au-5b1237
-  type: vless
-  server: 164.37.216.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-228483
-  type: vless
-  server: 178.83.114.25
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-d54a25
-  type: vless
-  server: 149.88.106.68
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-8b4149
-  type: vless
-  server: 178.83.114.34
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-72774c
-  type: vless
-  server: 163.128.99.186
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  client-fingerprint: chrome
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-ID-au-67404b
-  type: vless
-  server: 87.229.48.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-8b554b
-  type: vless
-  server: 178.83.114.43
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-KH-au-923034
-  type: vless
-  server: 164.37.216.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-0d7c0f
-  type: vless
-  server: 149.88.107.54
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-88fc94
-  type: vless
-  server: 149.88.107.35
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-LK-au-a21015
-  type: vless
-  server: 95.134.118.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-add828
-  type: vless
-  server: 66.90.116.78
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  client-fingerprint: chrome
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-SG-au-e2ae20
-  type: vless
-  server: 163.128.98.245
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: f85930b7b7fd1b57
-  client-fingerprint: safari
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-SG-au-2b2bf8
-  type: vless
-  server: 163.128.98.104
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-  client-fingerprint: chrome
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-NP-au-df0b32
-  type: vless
-  server: 147.136.86.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-71338f
-  type: vless
-  server: 149.88.106.76
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-PH-au-462df1
-  type: vless
-  server: 217.119.143.18
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-3882a8
-  type: vless
-  server: 45.43.206.160
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-0f120f
-  type: vless
-  server: 176.126.194.43
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-2eec18
-  type: vless
-  server: 176.126.192.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-abb65c
-  type: vless
-  server: 45.43.206.124
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-245312
-  type: vless
-  server: 45.43.192.61
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-972ebc
-  type: vless
-  server: 45.43.192.52
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-7b4c9d
-  type: vless
-  server: 176.126.194.25
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-325cb8
-  type: vless
-  server: 45.43.206.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-4d3ce7
-  type: vless
-  server: 176.126.194.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-c15fc9
-  type: vless
-  server: 45.43.192.34
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-7a337e
-  type: vless
-  server: 45.43.192.25
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-30aea7
-  type: vless
-  server: 176.116.34.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-45611b
-  type: vless
-  server: 188.208.51.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-782668
-  type: vless
-  server: 172.252.128.34
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-548409
-  type: vless
-  server: 45.43.206.43
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-b14059
-  type: vless
-  server: 45.43.192.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-2835a7
-  type: vless
-  server: 45.43.192.70
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-1efc39
-  type: vless
-  server: 172.252.128.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-f827cc
-  type: vless
-  server: 45.43.206.115
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-dfb50d
-  type: vless
-  server: 172.252.128.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-9aaf0d
-  type: vless
-  server: 173.232.201.52
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-3d5690
-  type: vless
-  server: 69.10.173.62
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-8ff569
-  type: vless
-  server: 176.126.194.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-811269
-  type: vless
-  server: 173.232.182.115
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-JP-au-e5015b
-  type: vmess
-  server: 82.47.148.35
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-e48d50
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-3534b9
-  type: vmess
-  server: 82.47.148.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-9b3748
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-77e90f
-  type: vmess
-  server: 82.47.148.26
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-TW-au-c300a0
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-156b8b
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-TW-au-9bcae9
-  type: vmess
-  server: 136.176.200.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-76b49f
-  type: vmess
-  server: 82.47.148.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-f829bc
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-KR-au-061042
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-afc83b
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-HK-au-33bc1e
-  type: vmess
-  server: 151.247.44.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-HK-au-10f1d3
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-TW-au-998041
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-71764b
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-758af1
-  type: vmess
-  server: 178.83.114.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-35c9fa
-  type: vmess
-  server: 178.83.114.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-4f0e58
-  type: vmess
-  server: 178.83.114.116
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-baa720
-  type: vmess
-  server: 178.83.114.107
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-26f150
-  type: vmess
-  server: 178.83.114.71
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-LK-au-881173
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-IN-au-03b77c
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-11591c
-  type: vmess
-  server: 178.83.114.80
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-HK-au-b74e83
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-ID-au-2761da
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-IN-au-9bb7f8
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-7f55c8
-  type: vmess
-  server: 178.83.114.78
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-NP-au-93a549
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-LK-au-c0f959
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-3a7a39
-  type: vmess
-  server: 178.83.114.89
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-NP-au-cb4b2b
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-467a0a
-  type: vmess
-  server: 178.83.114.69
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-bd4e59
-  type: vmess
-  server: 178.83.114.87
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-IN-au-750f64
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-KR-au-f12a53
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-PH-au-bca3d1
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-00b9c6
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-HK-au-7d4509
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-5191b0
-  type: vmess
-  server: 178.83.114.44
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-15a441
-  type: vmess
-  server: 169.197.142.22
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-ID-au-fd632a
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-897ad7
-  type: vmess
-  server: 149.88.107.38
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-8469b0
-  type: vmess
-  server: 178.83.114.51
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-MY-au-e91fe5
-  type: vmess
-  server: 152.233.3.33
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-a28299
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-SG-au-e82412
-  type: vmess
-  server: 178.83.114.33
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-HK-au-f925b5
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-BD-au-d5b660
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-a98774
-  type: vmess
-  server: 178.83.114.24
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-BD-au-2888bc
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-db371f
-  type: vmess
-  server: 45.43.192.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-801f86
-  type: vmess
-  server: 45.43.192.87
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-de04b0
-  type: vmess
-  server: 38.244.32.211
-  port: 57447
-  cipher: auto
-  network: ws
-  uuid: fbb697c2-6466-4b1d-bb7b-a4a77315ed13
-  alterId: 0
-  ws-opts:
-    path: /
-- name: FREE-TW-au-2eb925
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-df1198
-  type: vmess
-  server: 45.43.192.42
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-LK-au-033d3f
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-TH-au-7de6eb
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-da14ab
-  type: vmess
-  server: 176.126.194.42
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-d22d12
-  type: vmess
-  server: 185.242.5.122
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-JP-au-13ebb3
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-00afc3
-  type: vmess
-  server: 176.126.194.26
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-AU-au-64ef9e
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-BD-au-566928
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-2d4531
-  type: vmess
-  server: 45.43.192.62
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-e74f00
-  type: vmess
-  server: 188.208.51.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-f18b07
-  type: vmess
-  server: 176.126.194.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-PH-au-f98a11
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-04f90e
-  type: vmess
-  server: 176.126.192.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-2a92f4
-  type: vmess
-  server: 45.86.49.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-e319c4
-  type: vmess
-  server: 185.122.130.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-90384c
-  type: vmess
-  server: 176.126.194.33
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-KH-au-803d44
-  type: vmess
-  server: 164.37.216.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-bb5915
-  type: vmess
-  server: 158.173.4.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-2a5972
-  type: vmess
-  server: 176.126.194.35
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-IN-au-dae5db
-  type: vmess
-  server: 155.117.141.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-214304
-  type: vmess
-  server: 185.122.130.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-cc7957
-  type: vmess
-  server: 45.43.206.60
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-5b39fe
-  type: vmess
-  server: 45.43.206.98
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-20000f
-  type: vmess
-  server: 172.252.128.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-ef8d0a
-  type: vmess
-  server: 185.204.92.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-001e3a
-  type: vmess
-  server: 185.242.5.234
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-34ec9c
-  type: vmess
-  server: 185.204.92.6
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-72a039
-  type: vmess
-  server: 172.252.128.35
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-AU-au-4a4a45
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-e0c2e5
-  type: vmess
-  server: 178.83.114.114
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-1f012c
-  type: vmess
-  server: 45.43.192.24
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-4cec7f
-  type: vmess
-  server: 45.43.206.159
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-a42155
-  type: vmess
-  server: 45.43.206.15
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-491579
-  type: vmess
-  server: 45.43.206.8
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-9e9e3f
-  type: vmess
-  server: 185.122.130.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-ac1852
-  type: vmess
-  server: 45.43.192.71
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-f5e851
-  type: vmess
-  server: 31.59.70.17
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-0b011d
-  type: vmess
-  server: 172.252.128.44
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-206bd7
-  type: vmess
-  server: 79.110.54.186
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-4f284c
-  type: vmess
-  server: 45.43.206.42
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-d05289
-  type: vmess
-  server: 45.43.206.107
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-5ff102
-  type: ss
-  server: 158.173.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-ebd4a9
-  type: ss
-  server: 185.122.130.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-159956
-  type: ss
-  server: 45.86.49.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-33bfdb
-  type: ss
-  server: 82.102.31.178
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-25aed9
-  type: ss
-  server: 172.252.128.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-d824f5
-  type: ss
-  server: 79.110.53.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-AU-au-a92f3a
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-BD-au-ed48bb
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-eeff78
-  type: ss
-  server: 167.88.61.111
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-cf7a6d
-  type: ss
-  server: 79.110.53.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-3f909b
-  type: ss
-  server: 45.43.206.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-265a44
-  type: ss
-  server: 172.252.128.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-c8c5ea
-  type: ss
-  server: 169.197.142.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a2e8f9
-  type: ss
-  server: 79.110.53.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-26e375
-  type: ss
-  server: 167.88.61.6
+  server: 45.43.192.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1940,261 +51,15 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-IN-au-443452
+- name: FREE-US-au-c3c7e1
   type: ss
-  server: 155.117.141.18
+  server: 45.89.173.226
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-f5007b
+- name: FREE-SG-au-05787e
   type: ss
-  server: 45.86.48.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-988a79
-  type: ss
-  server: 92.113.194.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-8e8f14
-  type: ss
-  server: 158.173.6.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-b90595
-  type: ss
-  server: 173.232.182.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-e782fe
-  type: ss
-  server: 185.204.92.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-9409ea
-  type: ss
-  server: 139.64.165.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-c81ec3
-  type: ss
-  server: 185.116.172.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-092743
-  type: ss
-  server: 67.220.73.184
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-dc9858
-  type: ss
-  server: 87.249.134.166
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-1ac604
-  type: ss
-  server: 173.232.182.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-e436d3
-  type: ss
-  server: 76.9.109.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-7bfcfe
-  type: ss
-  server: 216.106.178.242
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-630893
-  type: ss
-  server: 167.88.62.7
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-203a2a
-  type: ss
-  server: 45.43.206.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-38ef73
-  type: ss
-  server: 167.88.62.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-45ee7e
-  type: ss
-  server: 45.43.206.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-e2cb53
-  type: ss
-  server: 216.106.178.241
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-757189
-  type: ss
-  server: 173.232.186.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-524b85
-  type: ss
-  server: 139.64.164.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a24f05
-  type: ss
-  server: 68.67.199.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-198adb
-  type: ss
-  server: 40.27.216.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-93df8b
-  type: ss
-  server: 38.114.121.182
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-cc0622
-  type: ss
-  server: 38.121.43.165
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-9535e1
-  type: ss
-  server: 173.232.182.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-3705f7
-  type: ss
-  server: 173.232.182.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-7eea9f
-  type: ss
-  server: 38.121.43.82
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-873d54
-  type: ss
-  server: 167.88.61.58
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-0fee1a
-  type: ss
-  server: 38.86.135.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-3d48d7
-  type: ss
-  server: 216.152.155.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a46534
-  type: ss
-  server: 38.86.135.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-7bb01a
-  type: ss
-  server: 45.43.192.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-059c81
-  type: ss
-  server: 82.102.31.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-0b074f
-  type: ss
-  server: 67.220.74.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-1b311c
-  type: ss
-  server: 162.251.61.16
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-d92c23
-  type: ss
-  server: 158.173.4.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-MX-au-ea71c4
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-402682
-  type: ss
-  server: 68.67.199.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-662c72
-  type: ss
-  server: 40.27.216.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-7f1a31
-  type: ss
-  server: 173.232.182.180
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-90613c
-  type: ss
-  server: 192.155.102.31
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-ec0b82
-  type: ss
-  server: 176.116.34.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-c7a270
-  type: ss
-  server: 173.249.164.9
+  server: 149.88.107.53
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2204,27 +69,33 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-c1add1
+- name: FREE-US-au-a2e8f9
   type: ss
-  server: 176.126.192.18
+  server: 79.110.53.2
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-CA-au-7253fd
+- name: FREE-US-au-eeff78
   type: ss
-  server: 178.93.212.135
+  server: 167.88.61.111
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-9ce917
+- name: FREE-SG-au-5ff102
   type: ss
-  server: 216.106.176.123
+  server: 158.173.142.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-471267
+- name: FREE-US-au-2e6fcb
   type: ss
-  server: 38.68.134.139
+  server: 45.86.49.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-a09ae1
+  type: ss
+  server: 82.102.31.122
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2234,117 +105,81 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-5e26b5
+- name: FREE-US-au-167308
   type: ss
-  server: 216.106.176.239
+  server: 45.43.192.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-CA-au-bed973
+- name: FREE-US-au-dd00e9
   type: ss
-  server: 178.93.212.180
+  server: 173.232.201.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-d1cdc1
+- name: FREE-US-au-203a2a
   type: ss
-  server: 68.67.199.153
+  server: 45.43.206.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-NZ-au-aab13c
+- name: FREE-AU-au-914b84
   type: ss
-  server: 151.241.36.9
+  server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-6ab0f1
+- name: FREE-JP-au-79d687
   type: ss
-  server: 40.27.216.9
+  server: 82.47.148.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-1dd429
+- name: FREE-US-au-ec0b82
   type: ss
-  server: 216.122.186.36
+  server: 176.116.34.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-4fd81c
+- name: FREE-US-au-8904b3
   type: ss
-  server: 67.220.95.182
+  server: 169.197.142.21
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-1f7814
+- name: FREE-US-au-2e6c77
   type: ss
-  server: 172.111.38.232
+  server: 139.64.165.125
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a41adb
+- name: FREE-US-au-2a25df
   type: ss
-  server: 142.202.48.81
+  server: 50.3.39.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-51645a
+- name: FREE-US-au-8a49e8
   type: ss
-  server: 38.107.226.42
+  server: 76.9.109.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-348bdd
+- name: FREE-VN-au-5b4a81
   type: ss
-  server: 66.163.125.167
+  server: 123.31.38.177
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-e56305
+- name: FREE-US-au-b17dcc
   type: ss
-  server: 173.232.186.27
+  server: 50.3.39.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-c3c7e1
+- name: FREE-US-au-1322a7
   type: ss
-  server: 45.89.173.226
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-355411
-  type: ss
-  server: 68.67.199.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-73bf14
-  type: ss
-  server: 216.152.149.160
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a0ec18
-  type: ss
-  server: 38.64.138.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-2d90d4
-  type: ss
-  server: 68.67.199.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-4034a3
-  type: ss
-  server: 142.202.48.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-6992c5
-  type: ss
-  server: 173.232.201.27
+  server: 107.158.254.10
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2354,63 +189,1359 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-b2cdce
+- name: FREE-US-au-7f1a31
   type: ss
-  server: 216.106.183.140
+  server: 173.232.182.180
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-CA-au-3f72a8
+- name: FREE-US-au-6fc2c0
   type: ss
-  server: 178.93.212.126
+  server: 79.127.183.110
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-4eca5d
+- name: FREE-PH-au-8f2516
   type: ss
-  server: 162.251.61.52
+  server: 217.119.143.20
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-56f4e0
+- name: FREE-US-au-3c3ed7
   type: ss
-  server: 38.91.107.65
+  server: 38.68.134.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-d8e5eb
+- name: FREE-US-au-7bfcfe
   type: ss
-  server: 69.33.238.9
+  server: 216.106.178.242
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-c6230a
+- name: FREE-US-au-265a44
   type: ss
-  server: 23.154.136.130
+  server: 172.252.128.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-08bbd8
+- name: FREE-US-au-e7f1f5
   type: ss
-  server: 167.17.69.217
+  server: 45.43.206.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-a4ef81
+- name: FREE-US-au-48b621
   type: ss
-  server: 169.197.140.156
+  server: 69.33.238.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-0b0ca1
+- name: FREE-US-au-de84aa
   type: ss
-  server: 38.128.66.21
+  server: 95.173.217.118
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-44c4df
+- name: FREE-US-au-7bd363
   type: ss
-  server: 162.211.120.107
+  server: 95.173.217.116
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-aef150
+  type: ss
+  server: 67.220.73.115
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-JP-au-bf6965
+  type: vless
+  server: 82.47.148.34
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-JP-au-7c589f
+  type: vless
+  server: 82.47.148.7
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-JP-au-2cac24
+  type: vless
+  server: 177.3.88.104
+  port: 46977
+  client-fingerprint: chrome
+  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+    short-id: ''
+  servername: www.amazon.com
+- name: FREE-JP-au-29d18b
+  type: vless
+  server: 88.216.193.204
+  port: 443
+  client-fingerprint: firefox
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
+    short-id: cb8f5700dbc2f15f
+  servername: jp.bvps.cloud
+- name: FREE-JP-au-387908
+  type: vless
+  server: 82.47.148.25
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-JP-au-bd3419
+  type: vless
+  server: 38.207.136.179
+  port: 443
+  client-fingerprint: random
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  servername: www.apple.com
+- name: FREE-JP-au-2f88bf
+  type: vless
+  server: 103.137.215.121
+  port: 443
+  client-fingerprint: chrome
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+- name: FREE-HK-au-5a22c2
+  type: vless
+  server: 151.247.44.16
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-ID-au-67404b
+  type: vless
+  server: 87.229.48.7
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-JP-au-5e634f
+  type: vless
+  server: 82.47.148.16
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-IN-au-132b69
+  type: vless
+  server: 155.117.141.16
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-HK-au-0ed843
+  type: vless
+  server: 151.247.44.7
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-6c0732
+  type: vless
+  server: 178.83.114.88
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-0d7c0f
+  type: vless
+  server: 149.88.107.54
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-5d5fee
+  type: vless
+  server: 178.83.114.61
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-228483
+  type: vless
+  server: 178.83.114.25
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-e2ae20
+  type: vless
+  server: 163.128.98.245
+  port: 443
+  client-fingerprint: safari
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+  servername: www.apple.com
+- name: FREE-SG-au-add828
+  type: vless
+  server: 66.90.116.78
+  port: 443
+  client-fingerprint: firefox
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+- name: FREE-SG-au-72774c
+  type: vless
+  server: 163.128.99.186
+  port: 443
+  client-fingerprint: safari
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  servername: www.apple.com
+- name: FREE-TH-au-15671b
+  type: vless
+  server: 82.110.49.16
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-KR-au-f41290
+  type: vless
+  server: 141.164.37.134
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-JP-au-66729b
+  type: vless
+  server: 88.216.193.165
+  port: 443
+  client-fingerprint: firefox
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
+    short-id: cb8f5700dbc2f15f
+  servername: jp.bvps.cloud
+- name: FREE-IN-au-7ffb0f
+  type: vless
+  server: 155.117.141.7
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-PH-au-f68ebf
+  type: vless
+  server: 217.119.143.9
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-NP-au-96cce6
+  type: vless
+  server: 147.136.86.16
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-da53db
+  type: vless
+  server: 45.43.206.133
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-c15fc9
+  type: vless
+  server: 45.43.192.34
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-KR-au-4562e3
+  type: vless
+  server: 141.164.54.56
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-0f120f
+  type: vless
+  server: 176.126.194.43
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-245312
+  type: vless
+  server: 45.43.192.61
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-2835a7
+  type: vless
+  server: 45.43.192.70
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-fa5d2e
+  type: vless
+  server: 185.122.130.7
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-8b4149
+  type: vless
+  server: 178.83.114.34
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-9bf6d3
+  type: vless
+  server: freenettunneling.sahanwickraramasinghe.tech
+  port: 443
+  uuid: b57c4221-a838-408c-8ca6-2e7ca1329ae1
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+- name: FREE-US-au-20750a
+  type: vless
+  server: 45.43.206.25
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-TW-au-942661
+  type: vless
+  server: 136.176.200.7
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-0ea9d4
+  type: vless
+  server: 45.43.206.106
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-8b554b
+  type: vless
+  server: 178.83.114.43
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-929f98
+  type: vless
+  server: 45.43.206.88
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-f5ce7c
+  type: vless
+  server: 45.86.49.16
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-JP-au-f829bc
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-9b3748
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-e48d50
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-afc83b
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-156b8b
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-76b49f
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-e5015b
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-TW-au-9bcae9
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-TW-au-2eb925
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-TW-au-c300a0
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-3534b9
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-KR-au-458a0f
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-TW-au-998041
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-KR-au-061042
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-KR-au-799b88
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-KR-au-f12a53
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-HK-au-7d4509
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-758af1
+  type: vmess
+  server: 178.83.114.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-LK-au-033d3f
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-IN-au-dae5db
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-3a7a39
+  type: vmess
+  server: 178.83.114.89
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-BD-au-566928
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-BD-au-2888bc
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-13ebb3
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-f8cf19
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-71764b
+  type: vmess
+  server: 178.83.114.26
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-e0c2e5
+  type: vmess
+  server: 178.83.114.114
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-a98774
+  type: vmess
+  server: 178.83.114.24
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-HK-au-b74e83
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-7e9034
+  type: vmess
+  server: 178.83.114.42
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-bd4e59
+  type: vmess
+  server: 178.83.114.87
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-8469b0
+  type: vmess
+  server: 178.83.114.51
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-KH-au-803d44
+  type: vmess
+  server: 164.37.216.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-7f55c8
+  type: vmess
+  server: 178.83.114.78
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-HK-au-33bc1e
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-467a0a
+  type: vmess
+  server: 178.83.114.69
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-04de1a
+  type: vmess
+  server: 178.83.114.35
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-a28299
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-PH-au-bca3d1
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-818271
+  type: vmess
+  server: 158.173.142.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-26f150
+  type: vmess
+  server: 178.83.114.71
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-JP-au-77e90f
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-LK-au-c0f959
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-PH-au-f98a11
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-35c9fa
+  type: vmess
+  server: 178.83.114.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-IN-au-03b77c
+  type: vmess
+  server: 155.117.141.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-HK-au-f925b5
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-TH-au-7de6eb
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-IN-au-750f64
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-15a441
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-SG-au-00b9c6
+  type: vmess
+  server: 178.83.114.105
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-2d4531
+  type: vmess
+  server: 45.43.192.62
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-292d2b
+  type: vmess
+  server: 178.83.114.60
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-ID-au-fd632a
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-IN-au-9bb7f8
+  type: vmess
+  server: 155.117.141.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-00117d
+  type: vmess
+  server: 45.43.206.132
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-245267
+  type: vmess
+  server: 45.43.206.69
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-57d80c
+  type: vmess
+  server: 176.126.194.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-baa720
+  type: vmess
+  server: 178.83.114.107
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-f72612
+  type: vmess
+  server: 45.43.192.33
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-e82412
+  type: vmess
+  server: 178.83.114.33
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-24487c
+  type: vmess
+  server: 31.59.70.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-801f86
+  type: vmess
+  server: 45.43.192.87
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-HK-au-10f1d3
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-fe1295
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-df00da
+  type: vmess
+  server: 45.43.206.123
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-db1659
+  type: vmess
+  server: 45.43.206.33
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-5191b0
+  type: vmess
+  server: 178.83.114.44
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-0dac4b
+  type: vmess
+  server: 45.43.192.35
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-e6dbeb
+  type: vmess
+  server: 188.208.51.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-4a85ec
+  type: vmess
+  server: 178.83.114.98
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-2e1385
+  type: vmess
+  server: 45.86.49.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-ae4483
+  type: vmess
+  server: 45.43.206.89
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-aebabb
+  type: vmess
+  server: 45.43.192.89
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-90384c
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-1f012c
+  type: vmess
+  server: 45.43.192.24
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-df1198
+  type: vmess
+  server: 45.43.192.42
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-NP-au-93a549
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-dd9dc9
+  type: vmess
+  server: 45.43.206.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-f57698
+  type: vmess
+  server: 45.86.49.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-e74f00
+  type: vmess
+  server: 188.208.51.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-214304
+  type: vmess
+  server: 185.122.130.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-40aca4
+  type: vmess
+  server: 45.43.206.26
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-NP-au-cb4b2b
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-d5da45
+  type: vmess
+  server: 45.43.206.105
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-a4c6d9
+  type: vmess
+  server: 45.43.206.134
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-7cc607
+  type: vmess
+  server: 45.43.206.71
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-ef8d0a
+  type: vmess
+  server: 185.204.92.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-0b011d
+  type: vmess
+  server: 172.252.128.44
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-TW-au-814243
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-NP-au-401f20
+  type: ss
+  server: 147.136.86.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-dfca17
+  type: ss
+  server: 31.59.70.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2420,1227 +1551,2132 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-SG-au-f7fd30
+  type: ss
+  server: 149.88.107.37
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-942c5a
+  type: ss
+  server: 169.197.142.83
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-9381bb
+  type: ss
+  server: 185.242.5.50
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-MY-au-b7093e
+  type: ss
+  server: 151.244.14.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-NP-au-a2d1a0
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-SG-au-aefed7
+  type: ss
+  server: 149.88.107.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-ac340f
+  type: ss
+  server: 169.197.142.136
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-44896d
+  type: ss
+  server: 188.208.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-4f0961
+  type: ss
+  server: 45.43.206.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-73b326
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-JP-au-d40cd6
+  type: ss
+  server: 163.8.44.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-27347c
+  type: ss
+  server: 82.102.30.34
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-bbfc09
+  type: ss
+  server: 79.110.54.186
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-8cf9e2
+  type: ss
+  server: 15.204.108.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-1065ec
+  type: ss
+  server: 38.68.134.232
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-KR-au-1e6490
+  type: ss
+  server: 158.247.233.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-6b9b0b
+  type: ss
+  server: 69.10.173.62
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-ID-au-c5eb6c
+  type: ss
+  server: 87.229.48.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-MY-au-0ac098
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-6ba259
+  type: ss
+  server: 45.43.206.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-06723d
+  type: ss
+  server: 173.232.201.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-b1170e
+  type: ss
+  server: 40.27.216.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-68dcec
+  type: ss
+  server: 38.18.231.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-e65150
+  type: ss
+  server: 23.157.40.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-011dcf
+  type: ss
+  server: 38.64.138.103
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-VN-au-c8299c
+  type: ss
+  server: 171.244.3.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-93df8b
+  type: ss
+  server: 38.114.121.182
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-d622e2
+  type: ss
+  server: 38.64.138.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-a8a8f3
+  type: ss
+  server: 67.220.70.102
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-1b007e
+  type: ss
+  server: 169.197.142.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-3f79e2
+  type: ss
+  server: 38.68.134.131
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-fee040
+  type: ss
+  server: 162.251.60.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-38c69a
+  type: ss
+  server: 38.68.135.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-3cfe3a
+  type: ss
+  server: 176.116.33.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-f1abb2
+  type: ss
+  server: 139.64.164.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-7aab11
+  type: ss
+  server: 173.232.182.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-CA-au-388cf2
+  type: ss
+  server: 178.93.212.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-ab7035
+  type: ss
+  server: 38.128.66.185
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-2167fd
+  type: ss
+  server: 38.128.66.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-ba6e5a
+  type: ss
+  server: 152.233.5.163
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-9535e1
+  type: ss
+  server: 173.232.182.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-59f9cf
+  type: ss
+  server: 38.64.138.199
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-89cd04
+  type: ss
+  server: 45.43.206.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-7f982c
+  type: ss
+  server: 162.251.61.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-2646e8
+  type: ss
+  server: 23.108.41.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-f0fc66
+  type: ss
+  server: 67.220.73.147
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-7eb077
+  type: ss
+  server: 216.152.155.211
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-f829e0
+  type: ss
+  server: 207.210.125.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-0e797d
+  type: ss
+  server: 169.197.140.220
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-6e2782
+  type: ss
+  server: 66.163.114.236
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-f4c628
+  type: ss
+  server: 148.72.133.96
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-6fe524
+  type: ss
+  server: 38.64.138.253
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-183e06
+  type: ss
+  server: 66.163.114.244
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-ae5bdf
+  type: ss
+  server: 40.27.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-CA-au-ccc80f
+  type: ss
+  server: 178.93.212.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-67a2c6
+  type: ss
+  server: 167.88.61.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-836b9b
+  type: ss
+  server: 167.88.62.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-863fb3
+  type: ss
+  server: 84.20.18.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-eca53d
+  type: ss
+  server: 167.88.62.206
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-dc98a0
+  type: ss
+  server: 162.251.61.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-0f97ab
+  type: ss
+  server: 207.210.125.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-e79215
+  type: ss
+  server: 162.251.60.56
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-80908b
+  type: ss
+  server: 68.67.199.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-5f09a0
+  type: ss
+  server: 76.9.109.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-b1300c
+  type: ss
+  server: 45.43.206.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-d3080b
+  type: ss
+  server: 140.150.199.26
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-405508
+  type: ss
+  server: 142.202.49.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-8f2d06
+  type: ss
+  server: 178.83.96.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-801f92
+  type: ss
+  server: 109.104.152.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-03e490
+  type: ss
+  server: 95.173.217.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-26eef1
+  type: ss
+  server: 67.220.85.197
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-6530c8
+  type: ss
+  server: 169.197.140.219
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-683a92
+  type: ss
+  server: 169.197.141.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-8426d8
+  type: ss
+  server: 38.86.135.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-3b7c6a
+  type: ss
+  server: 38.91.100.181
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-c81ec3
+  type: ss
+  server: 185.116.172.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-7ec77a
+  type: ss
+  server: 16.8.9.3
+  port: 8443
+  cipher: aes-256-gcm
+  password: m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg
+- name: FREE-US-au-ce3b7f
+  type: ss
+  server: 23.108.41.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-8e4de1
+  type: ss
+  server: 38.107.226.37
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-b08cb7
+  type: ss
+  server: 38.107.226.88
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-6281c4
+  type: ss
+  server: 38.91.101.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-PH-au-a2d273
+  type: ss
+  server: 217.119.143.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-b2cdce
+  type: ss
+  server: 216.106.183.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-47f55a
+  type: ss
+  server: 38.107.226.173
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-CA-au-c8cd7d
+  type: ss
+  server: 38.111.114.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-KR-au-93c00f
+  type: vless
+  server: 158.247.218.240
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-KR-au-f8974e
+  type: vless
+  server: 64.176.226.66
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-NP-au-df0b32
+  type: vless
+  server: 147.136.86.7
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-d54a25
+  type: vless
+  server: 149.88.106.68
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-88fc94
+  type: vless
+  server: 149.88.107.35
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-539211
+  type: vless
+  server: 66.90.116.135
+  port: 443
+  client-fingerprint: safari
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  servername: www.apple.com
 - name: FREE-SG-au-8d02b9
   type: vless
   server: 149.88.106.72
   port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
+  servername: cloudflare.com
+- name: FREE-KH-au-923034
+  type: vless
+  server: 164.37.216.16
+  port: 52014
+  client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
   flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-LK-au-a040bf
+  type: vless
+  server: 95.134.118.16
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
 - name: FREE-SG-au-6f7758
   type: vless
   server: 178.83.114.52
   port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
+  servername: cloudflare.com
+- name: FREE-KR-au-d40dd2
+  type: vless
+  server: 158.247.233.85
+  port: 52014
+  client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
   flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
 - name: FREE-SG-au-d6e2ed
   type: vless
   server: 149.88.107.38
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-bf128e
-  type: vless
-  server: 178.83.114.115
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-20750a
-  type: vless
-  server: 45.43.206.25
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-d8754d
-  type: vless
-  server: 45.43.206.34
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-KR-au-7b02b7
+  type: vless
+  server: 158.247.239.153
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-c50e40
-  type: vless
-  server: 45.43.206.70
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-SG-au-6c0732
+- name: FREE-US-au-2eec18
   type: vless
-  server: 178.83.114.88
+  server: 176.126.192.7
   port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-28861a
-  type: vless
-  server: 185.122.130.25
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
 - name: FREE-US-au-2ba00f
   type: vless
   server: 45.43.192.79
   port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-0ea9d4
-  type: vless
-  server: 45.43.206.106
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-00ec63
-  type: vless
-  server: 185.204.92.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-da53db
-  type: vless
-  server: 45.43.206.133
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-d424ec
-  type: vless
-  server: 23.238.110.6
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
-    short-id: b53f8b8c
-  client-fingerprint: chrome
-  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
-  flow: xtls-rprx-vision
-  servername: apple.com
 - name: FREE-US-au-1176f6
   type: vless
   server: 79.110.53.18
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: chrome
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-c684c4
-  type: vless
-  server: 169.197.142.21
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-3e5308
+- name: FREE-SG-au-bf128e
   type: vless
-  server: 45.43.206.61
+  server: 178.83.114.115
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: chrome
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-8d2f28
-  type: vless
-  server: 45.43.206.169
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-7b4c9d
+  type: vless
+  server: 176.126.194.25
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-3d6334
-  type: vless
-  server: 179.254.94.184
-  port: 443
   tls: true
-  reality-opts:
-    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
-    short-id: e6052385636f0700
-  client-fingerprint: firefox
-  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
   flow: xtls-rprx-vision
-  servername: www.bing.com
-- name: FREE-US-au-a45fd1
-  type: vless
-  server: 45.43.192.43
-  port: 52014
-  tls: true
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-1252c1
-  type: vless
-  server: 176.126.192.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-d220d3
-  type: vless
-  server: 172.252.128.25
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-4b393e
-  type: vless
-  server: 172.252.128.43
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-9f88da
-  type: vless
-  server: 23.157.40.70
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-24a527
-  type: vless
-  server: 45.43.192.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-f5ce7c
-  type: vless
-  server: 45.86.49.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-TW-au-942661
-  type: vless
-  server: 136.176.200.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-12a62b
-  type: vless
-  server: 167.88.61.143
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-96b8a6
-  type: vless
-  server: 185.122.130.16
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-e20dce
-  type: vless
-  server: 169.197.142.126
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-f956ae
-  type: vless
-  server: 45.43.206.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
 - name: FREE-US-au-069fec
   type: vless
   server: 176.126.194.34
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-891c0c
-  type: vless
-  server: 176.116.34.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-929f98
-  type: vless
-  server: 45.43.206.88
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-SG-au-2347ba
-  type: vless
-  server: 178.83.114.79
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-3a7340
-  type: vless
-  server: 173.232.201.25
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-b023bd
-  type: vless
-  server: 173.232.201.34
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-fc24f1
-  type: vless
-  server: 107.158.254.10
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-89c0fe
-  type: vless
-  server: 45.86.49.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: firefox
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-d3c348
-  type: vless
-  server: 50.3.39.16
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-d678a8
+- name: FREE-US-au-7a337e
   type: vless
-  server: 173.232.182.160
+  server: 45.43.192.25
   port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-4ef044
+- name: FREE-US-au-28861a
   type: vless
-  server: 185.116.172.7
+  server: 185.122.130.25
   port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-c50e40
+  type: vless
+  server: 45.43.206.70
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
   flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-96b8a6
+  type: vless
+  server: 185.122.130.16
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-3d6334
+  type: vless
+  server: 179.254.94.184
+  port: 443
+  client-fingerprint: firefox
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  servername: www.bing.com
+- name: FREE-US-au-abb65c
+  type: vless
+  server: 45.43.206.124
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-b14059
+  type: vless
+  server: 45.43.192.16
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-30aea7
+  type: vless
+  server: 176.116.34.16
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-KR-au-64e3ce
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: FREE-US-au-4d3ce7
+  type: vless
+  server: 176.126.194.16
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-1f8532
+  type: vless
+  server: 45.43.206.97
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-8ff569
+  type: vless
+  server: 176.126.194.7
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-d220d3
+  type: vless
+  server: 172.252.128.25
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-b32632
+  type: vless
+  server: 203.27.106.51
+  port: 443
+  client-fingerprint: chrome
+  uuid: e75a9a41-8a5b-4856-b374-cba1b4e31c38
+  tls: true
+  reality-opts:
+    public-key: ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js
+    short-id: 61c7ad85793e9bb4
+  servername: www.cloudflare.com
+- name: FREE-US-au-463be2
+  type: vless
+  server: 45.43.206.151
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-548409
+  type: vless
+  server: 45.43.206.43
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-9f88da
+  type: vless
+  server: 23.157.40.70
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
 - name: FREE-US-au-bda8a0
   type: vless
   server: 45.43.206.142
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: firefox
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-3cad0b
-  type: vless
-  server: 104.247.222.16
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-f956ae
+  type: vless
+  server: 45.43.206.7
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-f827cc
+  type: vless
+  server: 45.43.206.115
+  port: 52014
   client-fingerprint: chrome
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-4ccadd
-  type: vless
-  server: 50.3.39.52
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-f40409
+  type: vless
+  server: 45.43.206.79
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-45611b
+  type: vless
+  server: 188.208.51.7
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-dfb50d
+  type: vless
+  server: 172.252.128.16
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-1252c1
+  type: vless
+  server: 176.126.192.16
+  port: 52014
   client-fingerprint: firefox
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-9eea48
-  type: vless
-  server: 185.116.172.16
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-3882a8
+  type: vless
+  server: 45.43.206.160
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-adc6c6
-  type: vless
-  server: 169.197.142.84
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-BD-au-e9c565
+- name: FREE-US-au-4b393e
   type: vless
-  server: 155.117.215.16
+  server: 172.252.128.43
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-970d95
-  type: vless
-  server: 173.232.182.52
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-fa5d2e
-  type: vless
-  server: 185.122.130.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-44841d
-  type: vless
-  server: 173.232.182.43
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-KR-au-f41290
-  type: vless
-  server: 141.164.37.134
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-c63512
-  type: vless
-  server: 45.86.48.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-1ce67b
-  type: vless
-  server: 95.215.201.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-d3456c
-  type: vless
-  server: 50.3.39.43
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-23358a
-  type: vless
-  server: 173.232.182.106
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
 - name: FREE-US-au-9fc0fb
   type: vless
   server: 188.208.51.16
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-cd68a6
-  type: vless
-  server: 104.247.222.25
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-8d2f28
+  type: vless
+  server: 45.43.206.169
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-325cb8
+  type: vless
+  server: 45.43.206.16
+  port: 52014
   client-fingerprint: chrome
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-2954c1
-  type: vless
-  server: 45.43.192.88
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-24a527
+  type: vless
+  server: 45.43.192.7
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-e2feee
-  type: vless
-  server: 76.9.109.79
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-TH-au-2b8a9f
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  client-fingerprint: chrome
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  tls: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+    short-id: a6d88500078b6e0e
+  servername: www.cloudflare.com
+- name: FREE-US-au-89c0fe
+  type: vless
+  server: 45.86.49.7
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-b023bd
+  type: vless
+  server: 173.232.201.34
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-fc24f1
+  type: vless
+  server: 107.158.254.10
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-972ebc
+  type: vless
+  server: 45.43.192.52
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-a45fd1
+  type: vless
+  server: 45.43.192.43
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-3a7340
+  type: vless
+  server: 173.232.201.25
+  port: 52014
   client-fingerprint: firefox
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-51a7fc
-  type: vless
-  server: 50.3.39.25
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-ID-au-1fe3b6
+  type: vless
+  server: 87.229.48.16
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-aef4e9
-  type: vless
-  server: 173.232.182.61
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-9eea48
+  type: vless
+  server: 185.116.172.16
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-e20dce
+  type: vless
+  server: 169.197.142.126
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-782668
+  type: vless
+  server: 172.252.128.34
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
   flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-e479cb
+  type: vless
+  server: 173.232.182.142
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-9aaf0d
+  type: vless
+  server: 173.232.201.52
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-3d5690
+  type: vless
+  server: 69.10.173.62
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
 - name: FREE-US-au-3eb53f
   type: vless
   server: 50.3.39.61
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-PH-au-f68ebf
-  type: vless
-  server: 217.119.143.9
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-34adec
+  type: vless
+  server: 15.204.73.189
+  port: 80
+  client-fingerprint: chrome
+  uuid: 46eb36a9-1ac0-4127-9c62-671c55e6f3da
+  tls: true
+  reality-opts:
+    public-key: eNKogugQcLeYNThGzdlaD07Gc1aYyxnOUBRCAy6kaxs
+    short-id: badc3dc14ab0
+  servername: journalofbigdata.springeropen.com
+- name: FREE-US-au-12a62b
+  type: vless
+  server: 167.88.61.143
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-104e25
-  type: vless
-  server: 173.232.201.61
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-23358a
+  type: vless
+  server: 173.232.182.106
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-KR-au-57b8fb
+  type: vless
+  server: 203.227.191.97
+  port: 443
+  client-fingerprint: chrome
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+- name: FREE-US-au-c63512
+  type: vless
+  server: 45.86.48.7
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-86dfb1
-  type: vless
-  server: 173.232.182.16
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-4ecb8b
+- name: FREE-US-au-83cb12
   type: vless
-  server: 173.232.201.16
+  server: 50.3.39.34
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-JP-au-2cac24
-  type: vless
-  server: 177.3.88.104
-  port: 46977
   tls: true
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-    short-id: ''
-  client-fingerprint: chrome
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
   flow: xtls-rprx-vision
-  servername: www.amazon.com
-- name: FREE-US-au-c8b29c
-  type: vless
-  server: 173.249.164.16
-  port: 52014
-  tls: true
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-a34258
+  type: vless
+  server: 167.88.61.61
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-44841d
+  type: vless
+  server: 173.232.182.43
+  port: 52014
   client-fingerprint: chrome
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-6a25ee
-  type: vless
-  server: 40.27.216.52
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-4ef044
+  type: vless
+  server: 185.116.172.7
+  port: 52014
   client-fingerprint: chrome
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-1a5169
-  type: vless
-  server: 40.27.216.25
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-fd6a24
+- name: FREE-US-au-2954c1
   type: vless
-  server: 40.27.216.79
+  server: 45.43.192.88
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-dc345b
-  type: vless
-  server: 40.27.216.7
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-b08675
-  type: vless
-  server: 162.251.60.45
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-2a7c24
-  type: vless
-  server: 173.232.182.7
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-7411d6
+  type: vless
+  server: 76.9.109.61
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-d678a8
+  type: vless
+  server: 173.232.182.160
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
   flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-3cad0b
+  type: vless
+  server: 104.247.222.16
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-d5978d
+  type: vless
+  server: 173.232.182.88
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-811269
+  type: vless
+  server: 173.232.182.115
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-970d95
+  type: vless
+  server: 173.232.182.52
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-c5c60c
+  type: vless
+  server: 176.116.32.16
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-e2feee
+  type: vless
+  server: 76.9.109.79
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-63b1f0
+  type: vless
+  server: 76.9.109.16
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
 - name: FREE-US-au-bf4506
   type: vless
   server: 104.247.222.34
   port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-3e5308
+  type: vless
+  server: 45.43.206.61
+  port: 52014
   client-fingerprint: firefox
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-f5f7d6
-  type: vless
-  server: 92.113.194.7
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-836c4f
+- name: FREE-US-au-4c10b3
   type: vless
-  server: 188.208.49.7
+  server: 76.9.109.52
   port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-UA-au-77b21a
-  type: vless
-  server: 178.93.231.7
-  port: 52014
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-a2ab92
-  type: vless
-  server: 173.232.182.133
-  port: 52014
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-- name: FREE-US-au-c35107
-  type: vless
-  server: 15.204.73.189
-  port: 443
-  tls: true
-  reality-opts:
-    public-key: _dEVhyu4A7XiGfGIjw_OmIHQSGQOC1RkjqFGI1yinRc
-    short-id: c9
-  client-fingerprint: chrome
-  uuid: a061d5a3-c962-4d05-978d-b3e14d667165
-  servername: hive.codes
 - name: FREE-US-au-abf8a6
   type: vless
   server: 76.9.109.34
   port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
   servername: cloudflare.com
-- name: FREE-US-au-155b95
+- name: FREE-US-au-d3c348
   type: vless
-  server: 173.232.182.25
+  server: 50.3.39.16
   port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-1ce67b
+  type: vless
+  server: 95.215.201.7
+  port: 52014
   client-fingerprint: random
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
   flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
 - name: FREE-US-au-efbbdc
   type: vless
   server: 40.27.216.16
   port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-cd68a6
+  type: vless
+  server: 104.247.222.25
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-685adf
+  type: vless
+  server: 173.232.182.178
+  port: 52014
   client-fingerprint: firefox
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
   flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-- name: FREE-SG-au-7e9034
+- name: FREE-US-au-ba654f
+  type: vless
+  server: 173.232.182.34
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-6f432d
+  type: vless
+  server: 5.161.29.23
+  port: 443
+  client-fingerprint: random
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  servername: www.python.org
+- name: FREE-US-au-109781
+  type: vless
+  server: 162.251.61.199
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-a6dd81
+  type: vless
+  server: 38.128.66.93
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-6a25ee
+  type: vless
+  server: 40.27.216.52
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-82a40c
+  type: vless
+  server: 38.128.66.157
+  port: 52014
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-f5f7d6
+  type: vless
+  server: 92.113.194.7
+  port: 52014
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-US-au-c8b29c
+  type: vless
+  server: 173.249.164.16
+  port: 52014
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: FREE-SG-au-11591c
   type: vmess
-  server: 178.83.114.42
+  server: 178.83.114.80
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-LK-au-bd5673
+  type: vmess
+  server: 95.134.118.6
   port: 11371
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-545884
-  type: vmess
-  server: 176.126.194.24
-  port: 11371
   tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-SG-au-04de1a
+- name: FREE-TH-au-ade899
   type: vmess
-  server: 178.83.114.35
+  server: 82.110.49.17
   port: 1270
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-b68f69
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
   tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-US-au-53e9eb
+- name: FREE-ID-au-2761da
   type: vmess
-  server: 176.126.194.44
+  server: 87.229.48.8
   port: 1270
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-SG-au-818271
+- name: FREE-SG-au-897ad7
   type: vmess
-  server: 158.173.142.8
+  server: 149.88.107.38
   port: 1270
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-US-au-7de282
+- name: FREE-US-au-ac4c6a
   type: vmess
-  server: 176.126.194.8
+  server: 45.43.206.125
   port: 1270
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-00117d
-  type: vmess
-  server: 45.43.206.132
-  port: 11371
   tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-SG-au-4a85ec
+- name: FREE-US-au-bb5915
   type: vmess
-  server: 178.83.114.98
+  server: 158.173.4.8
   port: 1270
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-fe1295
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
   tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-cec02c
-  type: vmess
-  server: 45.43.192.51
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-aebabb
-  type: vmess
-  server: 45.43.192.89
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
 - name: FREE-US-au-a219b9
   type: vmess
   server: 185.122.130.24
   port: 11371
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-45c603
-  type: vmess
-  server: 38.244.32.211
-  port: 45586
-  cipher: auto
-  network: ws
-  uuid: c6324926-4c7e-46c6-df83-6feb94b441e2
-  alterId: 0
-  ws-opts:
-    path: /
-- name: FREE-SG-au-292d2b
-  type: vmess
-  server: 178.83.114.60
-  port: 11371
   tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-US-au-d5da45
+- name: FREE-US-au-34de6e
   type: vmess
-  server: 45.43.206.105
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-042c45
-  type: vmess
-  server: 172.252.128.42
-  port: 11371
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-7cc607
-  type: vmess
-  server: 45.43.206.71
+  server: 45.43.206.170
   port: 1270
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-d2bb62
-  type: vmess
-  server: 172.252.128.26
-  port: 1270
   tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-US-au-db5962
+- name: FREE-US-au-4120f0
   type: vmess
-  server: 45.43.192.26
-  port: 1270
-  tls: true
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-f72612
-  type: vmess
-  server: 45.43.192.33
+  server: 45.43.192.78
   port: 11371
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-f5e851
+  type: vmess
+  server: 31.59.70.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-82c463
+  type: vmess
+  server: 45.43.206.150
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-77f051
+  type: vmess
+  server: 45.43.206.125
+  port: 1270
+  cipher: none
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
   alterId: 0
   servername: xmfhlpy.com
 - name: FREE-US-au-4b9d8d
   type: vmess
   server: 176.116.34.6
   port: 11371
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-US-au-7d1ef3
+- name: FREE-US-au-042c45
   type: vmess
-  server: 45.43.206.161
-  port: 1270
-  tls: true
+  server: 172.252.128.42
+  port: 11371
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-bfd88c
+  type: vmess
+  server: 188.208.51.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-b68f69
+  type: vmess
+  server: 178.83.114.96
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-d2bb62
+  type: vmess
+  server: 172.252.128.26
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-CA-au-ada29c
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-US-au-483ab2
+  type: vmess
+  server: 45.43.192.44
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-2a5972
+  type: vmess
+  server: 176.126.194.35
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-1c077b
+  type: vmess
+  server: 45.43.206.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SG-au-9b8d70
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-d82ba6
+  type: vmess
+  server: 185.204.92.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-545884
+  type: vmess
+  server: 176.126.194.24
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-de047b
+  type: vmess
+  server: 45.43.206.141
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-9e9e3f
+  type: vmess
+  server: 185.122.130.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-00541d
+  type: vmess
+  server: 79.110.53.42
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-62cbc3
+  type: vmess
+  server: 45.43.206.152
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
   alterId: 0
   servername: xmfhlpy.com
 - name: FREE-US-au-bbff4e
   type: vmess
   server: 172.252.128.6
   port: 11371
-  tls: true
   cipher: auto
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-53e9eb
+  type: vmess
+  server: 176.126.194.44
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-10a203
+  type: vmess
+  server: 167.88.61.44
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-d05289
+  type: vmess
+  server: 45.43.206.107
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-CA-au-44f485
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-US-au-4cec7f
+  type: vmess
+  server: 45.43.206.159
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-f18b07
+  type: vmess
+  server: 176.126.194.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-bad00e
+  type: vmess
+  server: 45.43.192.8
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-34ec9c
+  type: vmess
+  server: 185.204.92.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-c7357d
+  type: vmess
+  server: 69.10.173.62
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-48d009
+  type: vmess
+  server: 45.43.206.80
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-d22d12
+  type: vmess
+  server: 185.242.5.122
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-ae1827
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-2a92f4
+  type: vmess
+  server: 45.86.49.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-04f90e
+  type: vmess
+  server: 176.126.192.6
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-89643a
+  type: vmess
+  server: 38.244.32.211
+  port: 31377
+  cipher: auto
+  uuid: fdb9b176-6c0b-4a30-8302-f8960ae508a7
+  alterId: 0
+- name: FREE-US-au-3a9b6d
+  type: vmess
+  server: 176.126.194.15
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-5b39fe
+  type: vmess
+  server: 45.43.206.98
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-ebf8fe
+  type: vmess
+  server: 45.43.206.51
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
   alterId: 0
   servername: xmfhlpy.com
