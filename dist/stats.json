@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:57:43Z",
+  "generated_at": "2026-12-30T06:24:05Z",
   "tool": "FreeNodeHub/1.0",
   "sources": [
     {
@@ -27,8 +27,8 @@
     "sanitized": 420,
     "duplicates_removed": 0,
     "after_cap": 420,
-    "probed_alive": 394,
-    "published": 394
+    "probed_alive": 396,
+    "published": 396
   },
   "rejected_reasons": {
     "bad_sni": 38,
@@ -42,7 +42,7 @@
     "ID": 5,
     "SG": 60,
     "HK": 8,
-    "US": 237,
+    "US": 239,
     "JP": 20,
     "PH": 5,
     "CA": 6,
@@ -64,7 +64,7 @@
   },
   "by_protocol": {
     "hysteria2": 1,
-    "ss": 193,
+    "ss": 195,
     "trojan": 1,
     "vless": 73,
     "vmess": 126
@@ -72,21 +72,21 @@
   "probe": {
     "enabled": true,
     "tested": 420,
-    "alive": 394,
+    "alive": 396,
     "loaded_ratio": 1.0,
-    "median_delay_ms": 77,
-    "min_delay_ms": 8,
-    "max_delay_ms": 4580
+    "median_delay_ms": 189,
+    "min_delay_ms": 6,
+    "max_delay_ms": 4561
   },
   "gate": {
-    "previous_total": 398,
-    "threshold": 199,
+    "previous_total": 394,
+    "threshold": 197,
     "decision": "publish",
-    "reason": "节点数 394 ≥ 门槛 199"
+    "reason": "节点数 396 ≥ 门槛 197"
   },
   "validation": {
     "ok": true,
-    "message": "time=\"2026-12-29T19:57:44.742251582Z\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-12-29T19:57:44.761023997Z\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-12-29T19:57:44.761045038Z\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-12-29T19:57:44.761167129Z\" level=info msg=\"Initial configuration complete, total time: 18ms\"\nconfiguration file /tmp/fnh-val-woy1im1a/validate.yaml test is successful"
+    "message": "time=\"2026-12-30T06:24:07.240452400Z\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-12-30T06:24:07.261036754Z\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-12-30T06:24:07.261060846Z\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-12-30T06:24:07.261188200Z\" level=info msg=\"Initial configuration complete, total time: 20ms\"\nconfiguration file /tmp/fnh-val-b5jdwe5y/validate.yaml test is successful"
   },
   "sources_excluded_by_license": [
     {
