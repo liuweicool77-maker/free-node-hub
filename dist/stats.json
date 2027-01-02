@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:52:32Z",
+  "generated_at": "2027-01-02T06:10:56Z",
   "tool": "FreeNodeHub/1.0",
   "sources": [
     {
@@ -27,8 +27,8 @@
     "sanitized": 420,
     "duplicates_removed": 0,
     "after_cap": 420,
-    "probed_alive": 380,
-    "published": 380
+    "probed_alive": 381,
+    "published": 381
   },
   "rejected_reasons": {
     "bad_sni": 38,
@@ -42,10 +42,10 @@
     "ID": 5,
     "SG": 50,
     "HK": 8,
-    "US": 234,
+    "US": 235,
     "JP": 20,
     "PH": 5,
-    "CA": 6,
+    "CA": 5,
     "UA": 1,
     "NZ": 1,
     "DE": 1,
@@ -59,34 +59,34 @@
     "BD": 3,
     "AU": 3,
     "CO": 1,
-    "FR": 3,
+    "FR": 4,
     "GB": 1
   },
   "by_protocol": {
     "hysteria2": 1,
-    "ss": 187,
+    "ss": 191,
     "trojan": 1,
-    "vless": 69,
-    "vmess": 122
+    "vless": 68,
+    "vmess": 120
   },
   "probe": {
     "enabled": true,
     "tested": 420,
-    "alive": 380,
+    "alive": 381,
     "loaded_ratio": 1.0,
-    "median_delay_ms": 185,
-    "min_delay_ms": 6,
-    "max_delay_ms": 4619
+    "median_delay_ms": 106,
+    "min_delay_ms": 12,
+    "max_delay_ms": 4126
   },
   "gate": {
-    "previous_total": 383,
-    "threshold": 191,
+    "previous_total": 380,
+    "threshold": 190,
     "decision": "publish",
-    "reason": "节点数 380 ≥ 门槛 191"
+    "reason": "节点数 381 ≥ 门槛 190"
   },
   "validation": {
     "ok": true,
-    "message": "time=\"2027-01-01T19:52:34.323608148Z\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2027-01-01T19:52:34.347428673Z\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2027-01-01T19:52:34.347446606Z\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2027-01-01T19:52:34.347591206Z\" level=info msg=\"Initial configuration complete, total time: 23ms\"\nconfiguration file /tmp/fnh-val-pzm8sad9/validate.yaml test is successful"
+    "message": "time=\"2027-01-02T06:10:58.081254733Z\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2027-01-02T06:10:58.099623691Z\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2027-01-02T06:10:58.099640977Z\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2027-01-02T06:10:58.099753376Z\" level=info msg=\"Initial configuration complete, total time: 18ms\"\nconfiguration file /tmp/fnh-val-_scfs6lz/validate.yaml test is successful"
   },
   "sources_excluded_by_license": [
     {
